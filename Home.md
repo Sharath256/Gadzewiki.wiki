@@ -1,5 +1,5 @@
 Welcome to the Gadzewiki wiki!`
-Introduction: 
+# Introduction: 
 		Gadzewiki is a blog website which holds information about all the available gadgets, upcoming ideas and technologies of modern world. Users of the system can browse through necessary information regarding topic or gadget they want to know. Eligible users can also add information regarding gadget or topic inform of user reviews and comment section. It will be all in one platform for every technology enthusiastic.
 	The client of this project is any user out there with proper internet connection and browser who has an interest in this website. Eligible Users with experience of using gadget or contribution to technology can edit and add information. Users can post reviews and comments regarding topic.	
 			The administrator of the project will maintain the website and adding the users to eligible list. Information regarding the topics like gadgets, technologies etc will be added and maintained by him.	
