@@ -5,7 +5,7 @@ Gadzewiki is a blog website which holds information about all the available gadg
 To create a system that will allow to user to gain information about the gadget and technologies. Enabling accessing and modifying information available on the website from eligible users only. Creating modules based on persons that access system according to their needs. Administrator having full privileges to the system adding or modifying information, regulating and managing users and taking necessary actions. Users can modify information only up to certain level regarding each gadget and each technology.
 # Requirements: 
 ## Hardware:
-* Processor: Any processor which has more > clock speed than INTEL Pentium IV
+* Processor: Any processor which has more clock speed than INTEL Pentium IV
 * RAM: 2GB or more
 * Hard Disk: 128GB or higher
 ## Software
